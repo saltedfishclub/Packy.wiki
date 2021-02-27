@@ -1,4 +1,4 @@
-`GET *` 下载数据库和仓库元信息  
+`GET /api/v1/databases` MediaType: `application/json` 获取维护中的仓库列表  
 仓库元信息示例：
 ```json
 [
