@@ -3,8 +3,7 @@
 ```json
 [
   {
-    "name": "official"
-    "interval" "1",
+    "name": "official",
     "file": "URL-TO-DATABASE"
   }
 ]
