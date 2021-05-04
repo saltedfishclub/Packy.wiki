@@ -1,1 +1,1 @@
-Welcome to the SquarePkg wiki!
+Welcome to the Packy wiki!
